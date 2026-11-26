@@ -1,0 +1,1 @@
+Yes, the regex is wrong. Fixing it breaks three customers who depend on it being wrong.
